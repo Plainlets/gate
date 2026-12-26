@@ -1,0 +1,14 @@
+{
+  "name": "@plainlets/gate",
+  "version": "0.1.0",
+  "description": "The Plainlets verification gate: schema, semantic checks, code-citation verification and claim-language lint for registry entries.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "main": "./src/index.mjs",
+  "exports": { ".": "./src/index.mjs", "./package.json": "./package.json" },
+  "bin": { "plainlets-gate": "./src/cli.mjs" },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test \"test/*.test.mjs\"" },
+  "dependencies": { "ajv": "^8.17.1", "ajv-formats": "^3.0.1" }
+}
